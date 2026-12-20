@@ -6,7 +6,7 @@ plt.rc("image", cmap="magma")
 
 kernel = tf.constant([[-1, -1, -1], [-1, 8, -1], [-1, -1, -1]])
 
-image = tf.io.read_file("boy3.jpg")
+image = tf.io.read_file("D:\\GitHub\\Personal project\\Pypy\\Practice_253_VLU\\Introduction_to_Artificial_Intelligence\\Lab4\\boy3.jpg")
 image = tf.io.decode_jpeg(image, channels=1)
 image = tf.image.resize(image, size=[600, 650])
 

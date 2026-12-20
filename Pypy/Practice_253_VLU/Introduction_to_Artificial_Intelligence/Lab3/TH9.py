@@ -1,8 +1,7 @@
 import string
 
-
 def check_common_password(password):
-    with open("passwords.txt", "r") as f:
+    with open("Pypy\\Practice_253_VLU\\Introduction_to_Artificial_Intelligence\\Lab3\\passwords.txt", "r") as f:
         common = f.read().splitlines()
     if password in common:
         return True
