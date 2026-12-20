@@ -1,12 +1,16 @@
 import tensorflow as tf
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+img_path = BASE_DIR / "boy3.jpg"
 
 plt.rc("figure", autolayout=True)
 plt.rc("image", cmap="magma")
 
 kernel = tf.constant([[-1, -1, -1], [-1, 8, -1], [-1, -1, -1]])
 
-image = tf.io.read_file("D:\\GitHub\\Personal project\\Pypy\\Practice_253_VLU\\Introduction_to_Artificial_Intelligence\\Lab4\\boy3.jpg")
+image = tf.io.read_file(str(img_path))
 image = tf.io.decode_jpeg(image, channels=1)
 image = tf.image.resize(image, size=[600, 650])
 

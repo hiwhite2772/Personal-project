@@ -1,7 +1,12 @@
 import string
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+img_path = BASE_DIR / "passwords.txt"
+
 
 def check_common_password(password):
-    with open("Pypy\\Practice_253_VLU\\Introduction_to_Artificial_Intelligence\\Lab3\\passwords.txt", "r") as f:
+    with open(img_path, "r") as f:
         common = f.read().splitlines()
     if password in common:
         return True
